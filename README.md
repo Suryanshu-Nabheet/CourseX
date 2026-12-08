@@ -1,4 +1,4 @@
-# CourseX
+<h1 align="center">CourseX</h1>
 
 <div align="center">
   <h3>A modern, full-featured Learning Management System built with Next.js 15, TypeScript, and Tailwind CSS</h3>

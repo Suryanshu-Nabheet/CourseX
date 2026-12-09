@@ -1,8 +1,8 @@
 <h1 align="center">CourseX</h1>
 
 <div align="center">
-  <h3>A modern, full-featured Learning Management System built with Next.js 15, TypeScript, and Tailwind CSS</h3>
-  <p>Designed for scalability, maintainability, and an exceptional developer experience</p>
+  <h3>A Learning Management System built with Next.js 15, TypeScript, and Tailwind CSS</h3>
+  <p>Structured for maintainability</p>
 </div>
 
 ## Quick Start
@@ -39,13 +39,13 @@ Visit `http://localhost:3000` to see the application.
 - Track revenue and earnings
 - View detailed analytics (enrollments, reviews, ratings)
 - Export course data
-- Comprehensive dashboard
+- Dashboard for courses, enrollments, and revenue
 
 ### Platform Features
 
 - Role-based authentication (Student/Instructor/Admin)
 - Google OAuth + Email/Password login
-- Beautiful, modern UI with Framer Motion animations
+- Framer Motion animations
 - Complete payment marketplace
 - Revenue tracking and splits
 - Local JSON storage (no database setup required for development)
